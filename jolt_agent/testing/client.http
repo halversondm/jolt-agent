@@ -1,0 +1,26 @@
+POST http://{{domain}}/apps/jolt_agent/users/halversondm/sessions/573df991-1498-4c66-ab8a-706dbab0d435
+accept: application/json
+Content-Type: application/json
+
+###
+
+POST http://{{domain}}/run
+accept: application/json
+Content-Type: application/json
+
+{
+  "appName": "jolt_agent",
+  "userId": "halversondm",
+  "sessionId": "573df991-1498-4c66-ab8a-706dbab0d435",
+  "newMessage": {
+    "parts": [
+      {
+        "text": "{\n    \"input_data\": {\n        \"rating\": {\n            \"primary\": {\n                \"value\": 3\n            },\n            \"quality\": {\n                \"value\": 3\n            }\n        }\n    },\n    \"output_data\": {\n        \"Rating\": 3,\n        \"SecondaryRatings\": {\n            \"quality\": {\n                \"Id\": \"quality\",\n                \"Value\": 3,\n                \"Range\": 5\n            }\n        },\n        \"Range\": 5\n    }\n}"
+      }
+    ]
+  },
+  "streaming": false
+}
+
+###
+
