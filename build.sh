@@ -1,1 +1,1 @@
-docker build --rm -f Dockerfile -t halversondm/jolt-agent:1.0.0 .
+docker build --rm -f Dockerfile -t halversondm/jolt-agent:latest .
