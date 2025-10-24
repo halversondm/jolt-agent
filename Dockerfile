@@ -46,4 +46,4 @@ WORKDIR /app
 EXPOSE 8000
 
 # Run the ADK API Server application by default
-CMD ["adk", "api_server", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["adk", "api_server", "--port", "8000"]
