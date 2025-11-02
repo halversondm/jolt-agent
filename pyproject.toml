@@ -8,4 +8,5 @@ dependencies = [
     "boto3>=1.40.55",
     "fastapi==0.118.3",
     "google-adk>=1.16.0",
+    "google-cloud-secret-manager>=2.25.0",
 ]
